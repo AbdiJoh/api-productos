@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación de la API - RapiDoc</title>
+    <!-- RapiDoc vía CDN (o usa <script src="node_modules/@rapidoc/rapidoc/bundles/rapidoc.min.js"></script> si instalaste) -->
+    <script type="module" src="https://unpkg.com/@rapidoc/rapidoc@latest/bundles/rapidoc.min.js"></script>
+    <style>
+        body { margin: 0; padding: 20px; font-family: Arial, sans-serif; }
+        h1 { text-align: center; color: #333; }
+    </style>
+</head>
+<body>
+    <h1>🛠️ Documentación de tu API con RapiDoc</h1>
+    <rapi-doc
+        spec-url="swagger.json"  <!-- Apunta a tu archivo swagger.json en la raíz -->
+        openapi-version="3.0.0"
+        show-header="false"
+        render-style="read"
+        theme="light"  <!-- O 'dark' para tema oscuro -->
+        font-size="medium"
+        allow-spec-url-override="true"
+        allow-spec-file-load="true"
+        allow-try="true"  <!-- Habilita pruebas interactivas -->
+        allow-authentication="true"  <!-- Si tienes auth en el futuro -->
+    ></rapi-doc>
+</body>
+</html>
